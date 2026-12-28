@@ -1,0 +1,77 @@
+.hero {
+    margin: 50px 60px;
+}
+
+.hero1 p:first-child {
+    font-size: 22px;
+    letter-spacing: 3px;
+    color: #18B7A5;
+}
+
+.hero1 p:first-child {
+    margin-bottom: 0;
+}
+
+.hero1 .developer {
+    font-size: 9em;
+    margin-right: 10px;
+    margin-top: 0;
+    margin-bottom: 0;
+    line-height: 1;
+}
+
+.resume-pro {
+    display: flex;
+    gap: 15px;
+}
+
+.resume-pro a {
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.resume-pro a:first-child {
+    background: #18B7A5;
+    color: #0F172A;
+}
+
+.resume-pro a:last-child {
+    border: 1px solid #64748B;
+    color: white;
+    
+}
+
+.resume-pro a:hover {
+    transform: translateY(-3px);
+}
+@media (max-width:860px){
+    .hero1 .developer{
+        font-size: 6.7em;
+    }
+}
+@media (max-width:650px){
+    .hero{
+        margin: 50px 30px;
+    }
+    .hero1 .developer{
+        font-size: 4em;
+    }
+    .resume-pro a{
+        padding: 6px 12px;
+    }
+    .hero1 p:first-child{
+        font-size: 18px;
+        letter-spacing: 2px;
+    }
+}
+@media (max-width:400px){
+    .hero1 .developer{
+        font-size: 3em;
+    }
+    .resume-pro a{
+        font-size: 12px;
+        padding: 4px 9px;
+    }
+}

@@ -1,0 +1,30 @@
+.about{
+    padding: 20px 22px;
+}
+.about-heading{
+    font-size: 2.7em;
+    padding-left: 30px;
+}
+.about-me {
+    padding-left: 40px;
+    max-width: 1500px;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #c5c5c5;
+}
+@media (max-width:860px){
+    .about-heading{
+        padding-left: 12px;
+        font-size: 2em;
+    }
+}
+@media (max-width:650px){
+    .about-heading{
+        padding-left: 12px;
+        font-size: 1.7em;
+    }
+    .about-me{
+        padding-left: 10px;
+        font-size: 14px;
+    }
+}
