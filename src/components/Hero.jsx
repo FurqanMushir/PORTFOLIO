@@ -1,5 +1,5 @@
-import '../styles/hero.css'
-
+import '../styles/hero.css';
+import Resume from '../assets/Resume.pdf';
 function Hero(){
     return(
         <div className="hero" id='hero'>
@@ -9,9 +9,7 @@ function Hero(){
                 <p>I build fast, responsive web apps.</p>
                 <div className="resume-pro">
                     <a href="">View Projects</a>
-                    <a href="" onClick={()=>{
-                        alert("NOT MADE NOW")
-                    }}>Download Resume</a>
+                    <a href={Resume}>Download Resume</a>
                 </div>
             </div>
             <div className="hero2"></div>
