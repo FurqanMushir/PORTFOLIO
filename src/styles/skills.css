@@ -7,9 +7,9 @@
 }
 .actual-skills {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
-    gap: 18px;
+    gap: 48px;
     flex-wrap: wrap;
     max-width: 900px;
     margin: 0 auto;
